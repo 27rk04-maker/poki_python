@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Pokédex <span>Explorer</span></h1>
+            <p>Search through all 1025 Pokémon from Generations 1–9</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="pokemonSearch" placeholder="Type a Pokémon name (e.g., Pikachu)..." autocomplete="off">
+            <div id="loading" class="hidden">Searching...</div>
+        </div>
+
+        <div id="results" class="results-grid">
+            <!-- Results will be injected here -->
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

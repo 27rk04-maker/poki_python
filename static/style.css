@@ -1,0 +1,141 @@
+:root {
+    --primary: #ff5350;
+    --secondary: #2c3e50;
+    --bg-dark: #0f172a;
+    --card-bg: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --accent: #38bdf8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+header h1 span {
+    color: var(--primary);
+}
+
+header p {
+    color: var(--text-muted);
+}
+
+.search-box {
+    position: relative;
+    margin-bottom: 3rem;
+}
+
+#pokemonSearch {
+    width: 100%;
+    padding: 1.2rem 2rem;
+    font-size: 1.2rem;
+    background: var(--card-bg);
+    border: 2px solid transparent;
+    border-radius: 1rem;
+    color: white;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+#pokemonSearch:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 20px rgba(255, 83, 80, 0.2);
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+    border-color: rgba(255, 83, 80, 0.3);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 1rem;
+}
+
+.card h3 {
+    text-transform: capitalize;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.card .id {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.card .types {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.type-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 2rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.stat span {
+    display: block;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.hidden { display: none; }
+#loading { text-align: center; margin-top: 10px; color: var(--primary); }
